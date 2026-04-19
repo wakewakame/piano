@@ -4,3 +4,4 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+hound = { git = "https://github.com/ruuda/hound.git", rev = "ad4ce81d06358d7bb6eb9c040934d3c695a1062a" }
