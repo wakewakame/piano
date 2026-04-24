@@ -1,5 +1,6 @@
 use std::env;
 use std::io;
+mod fft;
 
 fn reader_to_iter<'a, R: io::Read>(
     reader: &'a mut hound::WavReader<R>,
